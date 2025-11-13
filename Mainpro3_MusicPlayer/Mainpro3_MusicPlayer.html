@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="musicplayer.css">
+</head>
+
+<body>
+    <div class="player">
+        <div class="title" id="songTitle">Select Song</div>
+        <div class="controls">
+            <button onclick="prevSong()">Prev</button>
+            <button onclick="playPause()">Play/Pause</button>
+            <button onclick="stopSong()">Stop</button>
+            <button onclick="nextSong()">Next</button>
+        </div>
+        <div class="volume-control">
+            <label>🔊 Volume</label>
+            <input type="range" id="volume" min="0" max="1" step="0.01" value="1">
+        </div>
+        <div class="time">
+            <span id="currentTime">0:00</span> / <span id="duration">0:00</span>
+        </div>
+    </div>
+<script src="MusicPlayer.js"></script>
+</body>
+
+</html>

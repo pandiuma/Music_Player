@@ -1,0 +1,50 @@
+ .player {
+     background: #1e1e1e;
+     padding: 20px 30px;
+     border-radius: 12px;
+     box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+     text-align: center;
+     width: 350px;
+ }
+
+ .title {
+     font-size: 18px;
+     font-weight: bold;
+     margin-bottom: 10px;
+ }
+
+ .controls {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     margin: 15px 0;
+ }
+
+ button {
+     background: #0078ff;
+     border: none;
+     color: white;
+     padding: 10px 15px;
+     margin: 0 5px;
+     border-radius: 50%;
+     cursor: pointer;
+     transition: background 0.2s;
+ }
+
+ button:hover {
+     background: #005fcc;
+ }
+
+ .volume-control {
+     margin-top: 10px;
+ }
+
+ input[type="range"] {
+     width: 100%;
+ }
+
+ .time {
+     font-size: 14px;
+     margin-top: 8px;
+     color: #aaa;
+ }
